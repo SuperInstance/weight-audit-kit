@@ -1,0 +1,9 @@
+# crates.io snapshot for the weight-audit-kit audit tree.
+# fetched 2026-12-30 from https://crates.io/api/v1/crates/<crate>
+weight-journal 0.1.2
+tensor-region-merge 0.1.1
+fidelity-cert 0.1.1
+verdict-weight 0.1.1
+manifest-audit-verifier 0.1.1
+interval-core 0.1.2
+gguf-mmap 0.1.2

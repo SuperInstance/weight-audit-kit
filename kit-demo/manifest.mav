@@ -1,0 +1,22 @@
+MAV2
+manifest weight-audit-kit@0.1.0
+schema weight-audit-kit/manifest/v1
+generated_ms 1767225600000
+provides weight-journal@0.1.2 artifact artifacts/journal-actor-1.wj sha256 0db25e25c8b6f2789c4718fa18fdc9b7964db90f073d9e5bbfcf5706ecfc90f2 schema weight-journal/journal/v1
+requires weight-journal@^0.1.2 artifact artifacts/journal-actor-1.wj by weight-audit-kit@0.1.0
+provides weight-journal@0.1.2 artifact artifacts/journal-actor-2.wj sha256 2bdf52fa653d77b962579e7f2a49bb5908898dee6b871db50f47a0f478be5aaa schema weight-journal/journal/v1
+requires weight-journal@^0.1.2 artifact artifacts/journal-actor-2.wj by weight-audit-kit@0.1.0
+provides weight-journal@0.1.2 artifact artifacts/merged-journal.wjm sha256 be6cb510be050b1cc554d3bbd308ab0833e70a62debef651282acb4f6fc6441e schema weight-journal/merged-journal/v1
+requires weight-journal@^0.1.2 artifact artifacts/merged-journal.wjm by weight-audit-kit@0.1.0
+provides tensor-region-merge@0.1.1 artifact artifacts/merge-report.json sha256 8242a2dc81839dd23de2b64b0d6dc6d783783cb8f4ab8ceb30d43d46426a57e9 schema tensor-region-merge/report/v1
+requires tensor-region-merge@^0.1.1 artifact artifacts/merge-report.json by weight-audit-kit@0.1.0
+provides fidelity-cert@0.1.1 artifact artifacts/certificates.jsonl sha256 4060015ecc786e98ffc57d240eb50e412f2da0283f8dc02c3f9f2556437d10e2 schema fidelity-cert/certificate/v1
+requires fidelity-cert@^0.1.1 artifact artifacts/certificates.jsonl by weight-audit-kit@0.1.0
+provides verdict-weight@0.1.1 artifact artifacts/verdict.jsonl sha256 638ff5082b041941b107591dcdd5123bd172eea0a28aa8dbf082e6745b2d00a3 schema verdict-log/run/v1
+requires verdict-weight@^0.1.1 artifact artifacts/verdict.jsonl by weight-audit-kit@0.1.0
+provides manifest-audit-verifier@0.1.1 artifact artifacts/registry-snapshot.txt sha256 6e981bc986d62f2044fb5ad1f89d2e62f8d6fccddba37542dc3ac066ec4d7a1c schema manifest-audit-verifier/registry/v1
+requires manifest-audit-verifier@^0.1.1 artifact artifacts/registry-snapshot.txt by weight-audit-kit@0.1.0
+conforms-to verdict-weight@^0.1.1 artifact artifacts/verdict.jsonl schema verdict-log/run/v1
+mirrors weight-journal@^0.1.2 artifact artifacts/merged-journal.wjm schema weight-journal/merged-journal/v1
+declares gguf-mmap@^0.1.2 artifact artifacts/gguf-tensor-summary.json
+tree kit-demo-artifacts root=artifacts files=7 sha256=c407bee3b96900330e03c305d102769c709db1776c50b75cd28b8ce2d595eb36
