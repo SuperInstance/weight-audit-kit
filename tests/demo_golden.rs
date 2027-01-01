@@ -13,7 +13,7 @@ use weight_audit_kit::pipeline::{run_pipeline, PipelineOptions};
 use weight_audit_kit::{artifact_files, artifact_specs, manifest_text, verify_demo_tree};
 
 /// The golden tree digest of the standard demo.
-const GOLDEN_TREE_DIGEST: &str = "c407bee3b96900330e03c305d102769c709db1776c50b75cd28b8ce2d595eb36";
+const GOLDEN_TREE_DIGEST: &str = "019cb7f8969f63fab4e63bcaf831ee878928ac0f8c55df11cef9935b8d124a7e";
 
 /// The canonical byte string of the demo tree.
 fn canonical_bytes() -> Vec<u8> {

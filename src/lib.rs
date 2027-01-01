@@ -52,6 +52,11 @@
 #![forbid(unsafe_code)]
 #![warn(missing_docs)]
 
+// Compile the README example as a doctest without replacing the crate docs.
+#[cfg(doctest)]
+#[doc = include_str!("../README.md")]
+pub struct ReadmeDoctests;
+
 pub mod error;
 pub mod fixture;
 pub mod manifest;

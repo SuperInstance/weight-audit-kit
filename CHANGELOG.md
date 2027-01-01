@@ -2,6 +2,36 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.2.0 — 2026-12-31
+
+### Changed
+
+- Re-pinned the composition to the honesty-fixed leaves:
+  `fidelity-cert` `=0.1.2` (was `=0.1.1`) and `interval-core` `=0.1.3`
+  (was `=0.1.2`). The MAV2 `provides` pins, the registry snapshot and
+  the lockfile name those same versions.
+- Widened the optional `live-gguf` hook from the `gguf-mmap` 0.1 line to
+  the live 0.3 line. The hook stays read-only. The live write path stays
+  `[design-pending]`.
+- Re-ran the pipeline and re-pinned the committed `kit-demo` tree. The
+  golden tree digest moved; both numbers are in RESULTS.md. Certificate
+  bytes, journal bytes, the merge report and the verdict record did not
+  move.
+
+### Notes
+
+- Crate version 0.2.0 because artifact digests moved. A composition
+  proof whose manifest named the pre-correction leaves was the defect
+  under repair.
+- Existing kill tests were not re-tuned: the one-byte tamper still exits
+  1 naming the tree node, and two runs stay byte-identical.
+- MSRV 1.70, inherited from the composed required organs. The optional
+  `live-gguf` feature needs 1.74, because `gguf-mmap` declares 1.74.
+- The composition is proven at fixture level; nothing here has run
+  against a live engine. See the README's "Honest status" table.
+- `interval-core` 0.1.4 is not a pin of this release.
+- `#![forbid(unsafe_code)]`.
+
 ## 0.1.0 — 2026-12-30
 
 ### Added

@@ -62,14 +62,14 @@ pub const KIT_VERSION: &str = env!("CARGO_PKG_VERSION");
 pub const UPSTREAM: &[(&str, &str)] = &[
     ("weight-journal", "0.1.2"),
     ("tensor-region-merge", "0.1.1"),
-    ("fidelity-cert", "0.1.1"),
+    ("fidelity-cert", "0.1.2"),
     ("verdict-weight", "0.1.1"),
     ("manifest-audit-verifier", "0.1.1"),
-    ("interval-core", "0.1.2"),
+    ("interval-core", "0.1.3"),
 ];
 
 /// The optional crate the manifest declares but does not pin.
-pub const DECLARED_CRATE: (&str, &str) = ("gguf-mmap", "0.1.2");
+pub const DECLARED_CRATE: (&str, &str) = ("gguf-mmap", "0.3.0");
 
 /// One pinned artifact.
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -114,7 +114,7 @@ pub struct WrittenTree {
 pub fn registry_snapshot() -> String {
     let mut out = String::new();
     out.push_str("# crates.io snapshot for the weight-audit-kit audit tree.\n");
-    out.push_str("# fetched 2026-12-30 from https://crates.io/api/v1/crates/<crate>\n");
+    out.push_str("# fetched 2026-12-31 from https://crates.io/api/v1/crates/<crate>\n");
     for (name, version) in UPSTREAM {
         out.push_str(&format!("{name} {version}\n"));
     }
@@ -148,7 +148,7 @@ pub fn artifact_specs(artifacts: &PipelineArtifacts) -> Vec<ArtifactSpec> {
     specs.push(ArtifactSpec {
         path: format!("{TREE_ROOT}/certificates.jsonl"),
         producer: "fidelity-cert".to_string(),
-        version: "0.1.1".to_string(),
+        version: "0.1.2".to_string(),
         schema: CERTIFICATE_SCHEMA.to_string(),
     });
     specs.push(ArtifactSpec {

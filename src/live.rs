@@ -1,7 +1,7 @@
 //! A read-only hook over a real GGUF file. [design-pending]
 //!
 //! This module is behind the `live-gguf` feature and consumes another
-//! team's crate (`gguf-mmap`) as a black box, by version only. The hook
+//! team's crate (`gguf-mmap` 0.3) as a black box, by version only. The hook
 //! opens a GGUF file read-only and reports its tensor directory: names,
 //! shapes, dtypes and byte lengths.
 //!

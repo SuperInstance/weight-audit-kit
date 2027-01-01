@@ -4,24 +4,24 @@ version = 3
 
 [[package]]
 name = "fidelity-cert"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "732f6baa42dedc960c989736105c432746f1c60a24adedbd9813d568ee319e32"
+checksum = "42835a9212af296ef8d61beb5545d286b91eccc87997fe772c54ac42b2d651e0"
 dependencies = [
  "interval-core",
 ]
 
 [[package]]
 name = "gguf-mmap"
-version = "0.1.2"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "706c456489ce594f76719b7456291f8cb0f55a4f0ed51af545413974dadeb0aa"
+checksum = "2337772bebfc10c87174e0c59b820565b33cb09ae3f18c842e3121159d872aa0"
 
 [[package]]
 name = "interval-core"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a79aca16aecd590678f5f89743b423c415e499921a7f69973480413842a32375"
+checksum = "29946b37b9ac23f646563efc2433748b46439841233b3e97f6dff8d81d02e4eb"
 
 [[package]]
 name = "manifest-audit-verifier"
@@ -43,7 +43,7 @@ checksum = "abf3c794398717b77652bef66ec89dc65c6eb70759475988d0be8e7f53e9627a"
 
 [[package]]
 name = "weight-audit-kit"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "fidelity-cert",
  "gguf-mmap",
